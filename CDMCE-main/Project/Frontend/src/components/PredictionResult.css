@@ -1,0 +1,104 @@
+.cf-box {
+  background-color: #f1f1f1;
+  padding: 1.5rem;
+  border: 2px solid #000;
+  margin: 1.5rem 2.5rem;
+  background-color: #f1f1f1;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.cf-title {
+  font-size: 1.5rem;
+  color: #222;
+}
+
+.cf-container {
+  margin-bottom: 2rem;
+  padding: 1rem;
+  border: 1px solid #222;
+  border-radius: 8px;
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-x: auto;
+  background-color: transparent;
+}
+
+.cf-container {
+  overflow: auto;         /* or overflow-x/overflow-y depending on your use */
+  scrollbar-width: none;  /* Firefox */
+  -ms-overflow-style: none;  /* Internet Explorer 10+ */
+}
+
+.cf-container::-webkit-scrollbar {
+  display: none;          /* Chrome, Safari and Opera */
+}
+
+
+.cf-suggestion-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.cf-suggestion-item {
+  margin-bottom: 0.5rem;
+  word-wrap: break-word;
+}
+
+.option {
+  color: #333;
+  margin-bottom: 0.8rem;
+}
+
+@keyframes fadeSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.cf-suggestion-list {
+  list-style-type: disc;
+  padding-left: 1.5rem;
+  margin-top: 1rem;
+}
+
+.cf-suggestion-item {
+  margin-bottom: 0.5rem;
+  padding: 10px 20px;
+  list-style: none;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  background: linear-gradient(145deg, #f0f0f0, #e0e0e0); /* soft gradient */
+  color: #333;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);  /* subtle shadow */
+  opacity: 0;
+  animation: fadeSlideUp 0.4s ease-out forwards;
+  transition: background 0.3s, transform 0.2s;
+}
+
+.cf-suggestion-item:hover {
+  background: linear-gradient(145deg, #e2e2e2, #d2d2d2);
+  transform: scale(1.02);
+}
+
+
+/* Optional: stagger effect */
+.cf-suggestion-item:nth-child(1) {
+  animation-delay: 0.05s;
+}
+.cf-suggestion-item:nth-child(2) {
+  animation-delay: 0.1s;
+}
+.cf-suggestion-item:nth-child(3) {
+  animation-delay: 0.15s;
+}

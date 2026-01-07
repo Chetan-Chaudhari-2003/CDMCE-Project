@@ -1,0 +1,81 @@
+/* src/pages/Login.css */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef1f4;
+}
+
+.login-box {
+  width: 400px;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-title {
+  text-align: center;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  color: #000;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-input {
+  padding: 12px;
+  margin-bottom: 1rem;
+  border: 2px solid #000;
+  font-family: 'Arial', sans-serif;
+  border-radius: 8px;
+  color: #000;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+  font-weight: bold;
+}
+
+.login-input:focus {
+  font-weight: bold;
+  font-family: 'Arial', sans-serif;
+  outline: none;
+}
+
+.login-button {
+  font-family: 'Arial', sans-serif;
+  padding: 12px;
+  background: #000;
+  color: white;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-button:hover {
+  background: #333;
+}
+
+.login-signup-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-family: 'Arial', sans-serif;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+.login-signup-link a {
+  color: #000;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.login-signup-link a:hover {
+  text-decoration: underline;
+}

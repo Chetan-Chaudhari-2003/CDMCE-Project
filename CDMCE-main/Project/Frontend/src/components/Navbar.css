@@ -1,0 +1,64 @@
+/* src/components/Navbar.css */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0rem 0 0 2rem;
+  background-color: #222;
+  color: white;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.left {
+    display: flex;
+    gap: 50px;
+    align-items: center;
+}
+
+.user {
+    font-weight: bold;
+    font-size: 1.6rem;
+    color: rgb(160, 191, 255);
+}
+
+.navbar-logo {
+  font-weight: 900;
+  font-size: 2rem;
+  font-family: 'Poppins', sans-serif; /* Add Google Fonts Poppins for a modern look */
+  letter-spacing: 0.15em;
+  background: linear-gradient(90deg, #ffffff 0%, hsl(221, 100%, 68%) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  cursor: default;
+  user-select: none;
+  text-shadow: 2px 2px 6px rgba(53, 147, 255, 0.453);
+  transition: transform 0.3s ease;
+}
+
+.navbar-logo:hover {
+  transform: scale(1.1);
+}
+
+.navbar-welcome {
+  font-size: 1.4rem;
+  padding-bottom: 5px;
+}
+
+.navbar-logout-button {
+  background-color: #222;
+  height: 70px;
+  width: 120px;
+  border-left: 2px solid #999;
+  padding: 0.5rem 1.2rem;
+  border-radius: 0px;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 1.2rem;
+}
+
+.navbar-logout-button:hover {
+  background-color: #000;
+}

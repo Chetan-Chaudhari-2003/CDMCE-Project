@@ -1,0 +1,91 @@
+/* src/pages/InfluencePage.css
+.influence-page {
+}
+
+.shap-container {
+  max-width: 800px;
+  margin: auto;
+}
+
+.shap-container h2 {
+  text-align: center;
+  margin-bottom: 1rem;
+  margin-top: 2rem;
+} */
+
+
+
+
+
+
+/* .influence-page {
+  
+}
+
+.shap-container {
+  margin-top: 2rem;
+  padding: 1rem;
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+} */
+
+
+
+
+
+
+
+
+
+
+
+.influence-page {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f6f9;
+  min-height: 100vh;
+}
+
+.shap-container {
+  background: white;
+  padding: 2rem 3rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  max-width: 1000px;
+  margin: 0 auto;
+  margin-top: 2rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.shap-container:hover {
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 2rem;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 0.5rem;
+}
+
+.recharts-wrapper {
+  margin-top: 2rem;
+}
+
+.custom-tooltip {
+  background: #ffffff;
+  padding: 0.75rem 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #333;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
